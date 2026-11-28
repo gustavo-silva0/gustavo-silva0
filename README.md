@@ -1,5 +1,5 @@
-<h1 align="center">Hello World! 👋🌏 I'm Gustavo</h1>
-<h3 align="center">Computer Science student interested in Data Science, Simulation, Geospatial Data and Climatology</h3>
+<h1 align="center">Hello World! 👋🤖 I'm Gustavo</h1>
+<h3 align="center">Computer Science student passionate about Hardware, Embedded Systems, IoT, and Physical Simulations</h3>
 
 ---
 
@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <i>Late nights studying, coding, and connecting ideas across science and technology.</i>
+  <i>Late nights soldering, debugging embedded code, and building bridges between hardware and software.</i>
 </p>
 
 ## 🚀 About me
@@ -17,28 +17,24 @@
   <summary><b>Click here to know more about me ⬇️</b></summary>
   <br>
   
-  I am a Computer Science student deeply interested in understanding how data, systems, and simulations can explain real-world phenomena.  
-  My main focus is on <b>Data Science</b>, <b>Geospatial Analysis</b>, and <b>Climatology</b>, connecting computation with geography, physics, and environmental systems.
+  I am a Computer Science student deeply interested in how hardware, microcontrollers, and physics intersect to create smart, connected devices.  
+  My main focus is on <b>Embedded Systems</b>, <b>Internet of Things (IoT)</b>, <b>Hardware Design</b>, and <b>Physical Simulations</b>, bridging low-level programming with the physical world.
   
-  I enjoy learning not only programming languages, but also the <b>mathematical and scientific foundations</b> behind them, especially simulations and models of complex systems.
+  I enjoy exploring the <b>hardware-software interface</b>, writing efficient code for resource-constrained devices, and understanding the core physics and electronics behind modern technology.
   
-  - 🌱 Currently learning <b>C, SQL, Modeling and QGIS</b>  
-  - 👯 Interested in working with <b>Data Science & Applied Analysis</b>  
-  - 📝 I write articles on <b>Medium</b> about learning and technology  
-  - ✏️ Interested in learning <b>C++, R, Pandas, Fortran, Blender</b>  
-  - ⚛️ I enjoy <b>technology, chemistry, geography, geology, physics and chess</b>
+- 🌱 Currently learning <b>C, C++, Microcontrollers, and Circuit Design</b>  
+- 👯 Interested in collaborating on <b>IoT projects, embedded firmware, and hardware prototyping</b>  
+- 📝 I write articles on <b>Medium</b> about technology, embedded systems, and development  
+- ✏️ Interested in learning <b>Rust for embedded, RTOS, PCB Design (KiCad), and FPGA</b>  
+- ⚛️ I enjoy <b>electronics, physics, chemistry, geology, and chess</b>
 </details>
 
 ---
 <!--Links-->
 
 <p align="center">
-  <a href="https://www.kaggle.com/gustavosilvas" target="_blank">
-    <img src="/assets/kaggle.svg" width="45" />
-  </a>
-  &nbsp;&nbsp;
   <a href="https://medium.com/@g.silva0" target="_blank">
-    <img src="/assets/medium.svg" width="45" />
+    <img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" />
   </a>
 </p>
 
@@ -61,17 +57,13 @@
 ## 🛠️ Languages
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,python" />
-  <img src="https://upload.wikimedia.org/wikipedia/commons/8/84/Matplotlib_icon.svg"
-       width="48" height="48" alt="Matplotlib" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,arduino" />
 </p>
 
-## 🧰 Tools & Software
+## 🧰 Tools & Hardware / Software
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=vscode,git,postgres" />
-  <img src="https://upload.wikimedia.org/wikipedia/commons/9/91/QGIS_logo_new.svg" 
-       width="48" height="48" alt="QGIS" />
+  <img src="https://skillicons.dev/icons?i=git" />
   <img src="https://upload.wikimedia.org/wikipedia/commons/3/38/Jupyter_logo.svg"
        width="48" height="48" alt="Jupyter Notebook" />
 </p>
